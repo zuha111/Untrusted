@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNTRUSTED</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="scanlines"></div>
+
+<!-- START SCREEN -->
+<section id="menu" class="screen">
+
+    <div class="glitch-title" data-text="UNTRUSTED">
+        UNTRUSTED
+    </div>
+
+    <p class="subtitle">
+        THE GAME IS WATCHING. DON'T GIVE IT IDEAS.
+    </p>
+
+    <div class="menu-box">
+        <button id="startBtn">▶ START GAME</button>
+        <button id="howBtn">HOW TO PLAY</button>
+    </div>
+
+    <div class="robot">
+        ◉
+    </div>
+
+    <div class="terminal">
+        <p>I learn from everything you do.</p>
+        <p>Your moves. Your mistakes.</p>
+        <p>Your curiosity.</p>
+        <p class="green">I remember.</p>
+    </div>
+
+</section>
+
+
+<!-- GAME -->
+<section id="game" class="screen hidden">
+
+    <header>
+        <div>UNTRUSTED</div>
+        <div>LEVEL <span id="level">01</span></div>
+        <div id="score">0 / 1</div>
+    </header>
+
+    <div class="instructions">
+        <h3>INSTRUCTIONS</h3>
+        <p id="instruction">
+            Collect the <b class="blue">BLUE</b> crystal.<br>
+            Do NOT touch the <b class="red">RED</b> one.
+        </p>
+    </div>
+
+    <div class="system">
+        <h3>SYSTEM</h3>
+        <p>Observing...</p>
+        <p id="learning">Learning...</p>
+        <p id="adjusting">Adjusting...</p>
+    </div>
+
+    <div id="world">
+
+        <div id="player">
+            <div
